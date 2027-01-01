@@ -37,35 +37,76 @@ I'm an aspiring Software Development Engineer who enjoys building full-stack app
 
 ## 🛠️ Technical Skills
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 💻 Programming Languages
 
-<p>
 <img src="https://skillicons.dev/icons?i=java,js,python,html,css" />
-</p>
 
 ### 🎨 Frontend Development
 
-<p>
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,js" />
-</p>
 
 ### ⚙️ Backend Development
 
-<p>
 <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🗄️ Databases
 
-<p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
-</p>
 
 ### 🔧 Tools & Platforms
 
-<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,cloudflare" />
-</p>
+
+### 🧠 Core Computer Science
+
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- REST API Development
+- Authentication & Authorization
+
+</td>
+</tr>
+</table>
+
+---
+
+### 📚 Currently Exploring
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+☕ **Java Backend**
+
+Spring & Spring Boot
+
+</td>
+<td align="center" width="33%">
+
+🏗️ **Software Engineering**
+
+System Design & Microservices
+
+</td>
+<td align="center" width="33%">
+
+🌍 **Open Source**
+
+GitHub & GSoC
+
+</td>
+</tr>
+</table>
 
 ### 📚 Core Computer Science
 
