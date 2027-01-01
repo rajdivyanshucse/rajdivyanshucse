@@ -1,11 +1,10 @@
- 
-<div align="center">
+ <div align="center">
 
 # 👋 Hey, I'm Divyanshu Raj
 
 ### Full-Stack Developer | Java Programmer | AI & ML Enthusiast
 
-Building practical applications, solving problems, and continuously improving my engineering skills.
+*Building applications, solving problems, and growing as a software engineer.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rajdivyanshu18)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/rajdivyanshucse)
@@ -19,17 +18,17 @@ Building practical applications, solving problems, and continuously improving my
 
 ## 🚀 About Me
 
-I'm **Divyanshu Raj**, a Computer Science undergraduate pursuing **B.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning)** at **I.K. Gujral Punjab Technical University**.
+I'm **Divyanshu Raj**, a third-year B.Tech student specializing in **Computer Science & Engineering (AI & ML)** at **I.K. Gujral Punjab Technical University**.
 
-I'm an aspiring Software Development Engineer who enjoys building full-stack applications, solving Data Structures and Algorithms problems, and exploring intelligent software solutions.
+I'm passionate about software development, problem-solving and building practical applications. My primary focus is becoming a skilled Software Development Engineer with strong foundations in Java, DSA and full-stack development.
 
 - 🎓 B.Tech CSE (AI & ML) — 3rd Year
-- 💻 Strong foundation in **Java and Object-Oriented Programming**
+- 💻 Strong foundation in Java and Object-Oriented Programming
 - 🧠 Solved **285+ problems on LeetCode**
-- 🌐 Full-stack development with React.js, Node.js, Express.js and MongoDB
+- 🌐 Full-stack development using React.js, Node.js, Express.js and MongoDB
 - 🔐 Experience with REST APIs, JWT authentication and OTP verification
 - 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🌱 Currently strengthening my software engineering and backend development skills
+- 🌱 Currently learning Java, Spring and Spring Boot
 - 🎯 Career Goal: Software Development Engineer (SDE)
 - 🤝 Interested in internships, open-source contributions and collaborative development
 
@@ -47,22 +46,33 @@ I'm an aspiring Software Development Engineer who enjoys building full-stack app
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css,js" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
 
 ### ⚙️ Backend Development
 
 <img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+### 🔐 Authentication & APIs
+
+- RESTful API Development
+- JWT Authentication
+- Email OTP Verification
+- Google Authentication
 
 </td>
 <td width="50%" valign="top">
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=mongodb" />
+
+### ☁️ Cloud & Deployment
+
+<img src="https://skillicons.dev/icons?i=vercel,render,cloudinary" />
 
 ### 🔧 Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,cloudflare" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
 ### 🧠 Core Computer Science
 
@@ -71,52 +81,39 @@ I'm an aspiring Software Development Engineer who enjoys building full-stack app
 - Database Management Systems
 - Operating Systems
 - Computer Networks
-- REST API Development
-- Authentication & Authorization
+- Software Engineering
 
 </td>
 </tr>
 </table>
 
----
-
 ### 📚 Currently Exploring
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td width="33%" align="center">
 
 ☕ **Java Backend**
 
 Spring & Spring Boot
 
 </td>
-<td align="center" width="33%">
+<td width="33%" align="center">
 
 🏗️ **Software Engineering**
 
 System Design & Microservices
 
 </td>
-<td align="center" width="33%">
+<td width="33%" align="center">
 
 🌍 **Open Source**
 
-GitHub & GSoC
+GSoC & Community Contributions
 
 </td>
 </tr>
 </table>
-
-### 📚 Core Computer Science
-
-- Data Structures and Algorithms
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Operating Systems
-- Computer Networks
-- REST API Development
-- Authentication and Authorization
 
 ---
 
@@ -124,17 +121,17 @@ GitHub & GSoC
 
 ### 1. NeoVogue — Fashion Marketplace
 
-A full-stack fashion marketplace that enables users to explore fashion, customize designs and connect with designers.
+A full-stack fashion marketplace that allows users to explore fashion, transform existing designs and connect with designers.
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB, JWT, Razorpay, Cloudinary
 
 - User authentication and Google Sign-In
-- OTP-based email verification
-- Designer and customer workflows
-- Secure payment integration
+- Email OTP verification
+- Customer, designer and delivery partner workflows
+- Payment gateway integration
 - Cloud-based image and video uploads
 
-🔗 [GitHub](https://github.com/rajdivyanshucse)
+🔗 [Explore My GitHub](https://github.com/rajdivyanshucse)
 
 ### 2. SkillSetu — Workforce & Career Intelligence Platform
 
@@ -148,58 +145,57 @@ An intelligent career platform designed to help job seekers identify skill gaps,
 - Job application tracking
 - AI-powered career intelligence
 
-🔗 [GitHub](https://github.com/rajdivyanshucse)
+🔗 [Explore My GitHub](https://github.com/rajdivyanshucse)
 
-### 3. Postearn — Social Media Platform
+### 3. Postearn — Social Networking Platform
 
-A full-stack social networking application featuring interactive posts, user profiles and social engagement.
+A full-stack social platform focused on user-generated content and social interactions.
 
-**Tech Stack:** React.js, JavaScript, Node.js, Express.js, MongoDB, JWT, Cloudinary
+**Tech Stack:** React.js, JavaScript, Node.js, Express.js, MongoDB, JWT
 
 - User authentication and profiles
-- Create, update and delete posts
-- Likes and comments with nested replies
-- Follow/unfollow functionality
-- Search and messaging features
-- Multiple themes and responsive UI
+- Create, edit and delete posts
+- Likes and comments
+- Nested comment replies
+- Responsive frontend and backend integration
 
-🔗 [GitHub](https://github.com/rajdivyanshucse)
+🔗 [GitHub Repository](https://github.com/rajdivyanshucse/Postearn)
 
 ### 4. GovConnect — Digital Governance Platform
 
 A digital governance concept inspired by Estonia's X-Road interoperability architecture.
 
 - Digital identity and service portal concepts
-- Government service integration
+- Government service integration concepts
 - Interoperability-focused architecture
 - Structured frontend implementation
 
-🔗 [GitHub](https://github.com/rajdivyanshucse)
+🔗 [Explore My GitHub](https://github.com/rajdivyanshucse)
 
 ### 5. RetailPulse AI — Retail Analytics
 
-A data analytics project focused on extracting useful business insights from e-commerce data.
+A data analytics project focused on extracting meaningful business insights from e-commerce datasets.
 
-**Tech Stack:** Python, Pandas, NumPy, Data Analysis, SQL, Power BI (planned)
+**Tech Stack:** Python, Pandas, NumPy, Data Analysis
 
 - E-commerce dataset processing
 - Data cleaning and preprocessing
-- Business-oriented analytical workflows
-- Retail performance insights
+- Data validation and analytical workflows
+- Retail performance analysis
 
-🔗 [GitHub](https://github.com/rajdivyanshucse)
+🔗 [GitHub Repository](https://github.com/rajdivyanshucse/RetailPulse)
 
 ---
 
 ## 🧠 Data Structures & Algorithms
 
-I regularly practice problem-solving to improve my logical thinking, algorithmic efficiency and coding skills.
+Consistent problem-solving is an important part of my software engineering journey.
 
 <div align="center">
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/rajdivyanshu?theme=dark&font=Baloo&ext=heatmap)](https://leetcode.com/rajdivyanshu/)
 
-**285+ Problems Solved**
+**285+ Problems Solved on LeetCode**
 
 </div>
 
@@ -207,7 +203,13 @@ I regularly practice problem-solving to improve my logical thinking, algorithmic
 
 ## 🏆 Achievements
 
-- 🥈 **Runner-up — Tech Trivia 2.0**
+<div align="center">
+
+🏆 **Tech Trivia 2.0**
+
+🥈 Runner-up
+
+</div>
 
 ---
 
@@ -225,21 +227,21 @@ I regularly practice problem-solving to improve my logical thinking, algorithmic
 
 ---
 
-## 🎯 Currently Focusing On
+## 🎯 Goals & Learning Journey
 
-- Advanced Data Structures and Algorithms
-- Java and Spring Boot
-- Backend Engineering and API Design
-- System Design fundamentals
-- Open Source Contributions
-- AI/ML application development
-- Building scalable full-stack applications
+- Strengthen Java and Spring Boot development
+- Master advanced DSA and problem-solving
+- Learn System Design and scalable backend architecture
+- Contribute to meaningful open-source projects
+- Prepare for Google Summer of Code (GSoC)
+- Gain practical software development internship experience
+- Build scalable and impactful applications
 
 ---
 
 ## 🤝 Let's Connect!
 
-I'm always interested in connecting with developers, collaborating on meaningful projects, contributing to open source and exploring software engineering opportunities.
+I'm always open to connecting with developers, collaborating on interesting projects, contributing to open source and exploring software engineering opportunities.
 
 <div align="center">
 
@@ -253,7 +255,7 @@ I'm always interested in connecting with developers, collaborating on meaningful
 
 ---
 
-### "Build. Break. Learn. Improve. Repeat."
+### "Build. Learn. Solve. Improve. Repeat."
 
 ⭐ Thanks for visiting my profile!
 
